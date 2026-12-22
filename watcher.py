@@ -23,7 +23,7 @@ import requests
 # ---------------------------------------------------------------- config ---
 # Origins: a trip matches if pickup is within radius_km of any point,
 # OR the pickup name/city contains one of the keywords.
-ORIGINS = {
+DESTINATION = {
     "Stockholm": {"lat": 59.3326, "lon": 18.0649, "radius_km": 35,
                   "keywords": ["stockholm", "bromma", "solna", "sundbyberg", "kista",
                                "nacka", "taby", "danderyd", "lidingo", "sollentuna",
@@ -36,7 +36,7 @@ ORIGINS = {
     "Uppsala":   {"lat": 59.8586, "lon": 17.6389, "radius_km": 15,
                   "keywords": ["uppsala"]},
 }
-DESTINATION = {"name": "Östersund", "lat": 63.1792, "lon": 14.6357, "radius_km": 20,
+ORIGINS = {"name": "Östersund", "lat": 63.1792, "lon": 14.6357, "radius_km": 20,
                "keywords": ["ostersund", "froson", "are ostersund"]}
 
 HERTZ_URL = "https://www.hertzfreerider.se/api/transport-routes/?country=SWEDEN"
